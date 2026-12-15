@@ -1,0 +1,7 @@
+model,mean_CV_AP,mean_CV_AUROC,parameters
+M0_reference,0.4704711294259273,0.8103821775631269,"{""model__C"": 10}"
+M1_ridge,0.6395684096670923,0.8664331434975319,"{""model__C"": 0.1}"
+M2_elastic_net,0.6481278002252324,0.8699644608552835,"{""model__C"": 0.1, ""model__l1_ratio"": 1.0}"
+M3_PCA_logistic,0.6274178992852246,0.8581909068929914,"{""model__C"": 1.0, ""pca__n_components"": 40}"
+M4_random_forest,0.6507272944474966,0.873243760283478,"{""model__max_depth"": null, ""model__min_samples_leaf"": 10}"
+M5_XGBoost,0.6573901843135195,0.8732466343538194,"{""model__max_depth"": 2}"

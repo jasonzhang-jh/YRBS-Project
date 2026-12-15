@@ -1,0 +1,15 @@
+{
+  "preferred_model": "M5_XGBoost",
+  "selection_metric": "mean development five-fold AP",
+  "threshold": 0.5,
+  "recalibration": "none; calibration assessed diagnostically",
+  "models": [
+    "M0_reference",
+    "M1_ridge",
+    "M2_elastic_net",
+    "M3_PCA_logistic",
+    "M4_random_forest",
+    "M5_XGBoost"
+  ],
+  "note": "CV estimates participate in tuning and are optimistic; held-out scores assess generalization."
+}
