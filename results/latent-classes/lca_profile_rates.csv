@@ -1,0 +1,301 @@
+panel,k,group,n,indicator,observed,yes,rate
+102 inputs,1,1,3397,School bullying,3352,1375,0.4102028639618138
+102 inputs,1,1,3397,Electronic bullying,3360,1236,0.3678571428571429
+102 inputs,1,1,3397,Persistent sadness,3373,2942,0.8722205751556478
+102 inputs,1,1,3397,Ever used a vaping product,3333,1906,0.5718571857185718
+102 inputs,1,1,3397,Recent alcohol use,3196,1104,0.3454317897371715
+102 inputs,1,1,3397,Recent marijuana use,3276,1079,0.32936507936507936
+102 inputs,1,1,3397,Ever had sexual intercourse,2940,1396,0.4748299319727891
+102 inputs,1,1,3397,Short sleep (≤5 hours),2853,1122,0.3932702418506835
+102 inputs,1,1,3397,Unstable housing,2591,135,0.052103434967194134
+102 inputs,1,1,3397,Feels close to people at school,1971,766,0.38863521055301875
+102 inputs,2,1,1799,School bullying,1777,680,0.3826674169949353
+102 inputs,2,1,1799,Electronic bullying,1781,546,0.30656934306569344
+102 inputs,2,1,1799,Persistent sadness,1788,1519,0.8495525727069351
+102 inputs,2,1,1799,Ever used a vaping product,1774,720,0.40586245772266066
+102 inputs,2,1,1799,Recent alcohol use,1706,349,0.20457209847596716
+102 inputs,2,1,1799,Recent marijuana use,1756,309,0.17596810933940774
+102 inputs,2,1,1799,Ever had sexual intercourse,1534,0,0.0
+102 inputs,2,1,1799,Short sleep (≤5 hours),1538,555,0.36085825747724315
+102 inputs,2,1,1799,Unstable housing,1390,46,0.033093525179856115
+102 inputs,2,1,1799,Feels close to people at school,1026,402,0.391812865497076
+102 inputs,2,2,1598,School bullying,1575,695,0.44126984126984126
+102 inputs,2,2,1598,Electronic bullying,1579,690,0.4369854338188727
+102 inputs,2,2,1598,Persistent sadness,1585,1423,0.8977917981072555
+102 inputs,2,2,1598,Ever used a vaping product,1559,1186,0.7607440667094291
+102 inputs,2,2,1598,Recent alcohol use,1490,755,0.5067114093959731
+102 inputs,2,2,1598,Recent marijuana use,1520,770,0.506578947368421
+102 inputs,2,2,1598,Ever had sexual intercourse,1406,1396,0.9928876244665719
+102 inputs,2,2,1598,Short sleep (≤5 hours),1315,567,0.4311787072243346
+102 inputs,2,2,1598,Unstable housing,1201,89,0.07410491257285595
+102 inputs,2,2,1598,Feels close to people at school,945,364,0.3851851851851852
+102 inputs,3,1,1744,School bullying,1723,654,0.379570516540917
+102 inputs,3,1,1744,Electronic bullying,1728,527,0.30497685185185186
+102 inputs,3,1,1744,Persistent sadness,1731,1466,0.8469093009820913
+102 inputs,3,1,1744,Ever used a vaping product,1719,670,0.389761489237929
+102 inputs,3,1,1744,Recent alcohol use,1650,299,0.1812121212121212
+102 inputs,3,1,1744,Recent marijuana use,1704,262,0.15375586854460094
+102 inputs,3,1,1744,Ever had sexual intercourse,1480,0,0.0
+102 inputs,3,1,1744,Short sleep (≤5 hours),1488,528,0.3548387096774194
+102 inputs,3,1,1744,Unstable housing,1342,45,0.03353204172876304
+102 inputs,3,1,1744,Feels close to people at school,981,382,0.3893985728848114
+102 inputs,3,2,1062,School bullying,1051,404,0.384395813510942
+102 inputs,3,2,1062,Electronic bullying,1057,384,0.3632923368022706
+102 inputs,3,2,1062,Persistent sadness,1060,937,0.8839622641509434
+102 inputs,3,2,1062,Ever used a vaping product,1046,679,0.6491395793499044
+102 inputs,3,2,1062,Recent alcohol use,1013,329,0.32477788746298125
+102 inputs,3,2,1062,Recent marijuana use,1028,345,0.3356031128404669
+102 inputs,3,2,1062,Ever had sexual intercourse,963,963,1.0
+102 inputs,3,2,1062,Short sleep (≤5 hours),879,332,0.37770193401592717
+102 inputs,3,2,1062,Unstable housing,808,19,0.023514851485148515
+102 inputs,3,2,1062,Feels close to people at school,635,243,0.3826771653543307
+102 inputs,3,3,591,School bullying,578,317,0.5484429065743944
+102 inputs,3,3,591,Electronic bullying,575,325,0.5652173913043478
+102 inputs,3,3,591,Persistent sadness,582,539,0.9261168384879725
+102 inputs,3,3,591,Ever used a vaping product,568,557,0.9806338028169014
+102 inputs,3,3,591,Recent alcohol use,533,476,0.8930581613508443
+102 inputs,3,3,591,Recent marijuana use,544,472,0.8676470588235294
+102 inputs,3,3,591,Ever had sexual intercourse,497,433,0.8712273641851107
+102 inputs,3,3,591,Short sleep (≤5 hours),486,262,0.5390946502057613
+102 inputs,3,3,591,Unstable housing,441,71,0.16099773242630386
+102 inputs,3,3,591,Feels close to people at school,355,141,0.3971830985915493
+102 inputs,4,1,1166,School bullying,1147,432,0.37663469921534437
+102 inputs,4,1,1166,Electronic bullying,1153,340,0.2948829141370338
+102 inputs,4,1,1166,Persistent sadness,1154,937,0.8119584055459272
+102 inputs,4,1,1166,Ever used a vaping product,1146,190,0.16579406631762653
+102 inputs,4,1,1166,Recent alcohol use,1093,67,0.06129917657822507
+102 inputs,4,1,1166,Recent marijuana use,1145,17,0.014847161572052401
+102 inputs,4,1,1166,Ever had sexual intercourse,961,0,0.0
+102 inputs,4,1,1166,Short sleep (≤5 hours),1002,328,0.3273453093812375
+102 inputs,4,1,1166,Unstable housing,887,34,0.038331454340473504
+102 inputs,4,1,1166,Feels close to people at school,626,243,0.38817891373801916
+102 inputs,4,2,1068,School bullying,1057,405,0.38315988647114474
+102 inputs,4,2,1068,Electronic bullying,1063,385,0.3621825023518344
+102 inputs,4,2,1068,Persistent sadness,1067,942,0.8828491096532334
+102 inputs,4,2,1068,Ever used a vaping product,1053,684,0.6495726495726496
+102 inputs,4,2,1068,Recent alcohol use,1021,330,0.3232125367286974
+102 inputs,4,2,1068,Recent marijuana use,1036,348,0.3359073359073359
+102 inputs,4,2,1068,Ever had sexual intercourse,973,973,1.0
+102 inputs,4,2,1068,Short sleep (≤5 hours),890,334,0.3752808988764045
+102 inputs,4,2,1068,Unstable housing,820,20,0.024390243902439025
+102 inputs,4,2,1068,Feels close to people at school,646,246,0.38080495356037153
+102 inputs,4,3,644,School bullying,641,257,0.40093603744149764
+102 inputs,4,3,644,Electronic bullying,638,218,0.34169278996865204
+102 inputs,4,3,644,Persistent sadness,642,594,0.9252336448598131
+102 inputs,4,3,644,Ever used a vaping product,638,548,0.8589341692789969
+102 inputs,4,3,644,Recent alcohol use,621,293,0.4718196457326892
+102 inputs,4,3,644,Recent marijuana use,620,300,0.4838709677419355
+102 inputs,4,3,644,Ever had sexual intercourse,573,0,0.0
+102 inputs,4,3,644,Short sleep (≤5 hours),543,230,0.42357274401473294
+102 inputs,4,3,644,Unstable housing,508,12,0.023622047244094488
+102 inputs,4,3,644,Feels close to people at school,401,158,0.3940149625935162
+102 inputs,4,4,519,School bullying,507,281,0.5542406311637081
+102 inputs,4,4,519,Electronic bullying,506,293,0.5790513833992095
+102 inputs,4,4,519,Persistent sadness,510,469,0.9196078431372549
+102 inputs,4,4,519,Ever used a vaping product,496,484,0.9758064516129032
+102 inputs,4,4,519,Recent alcohol use,461,414,0.8980477223427332
+102 inputs,4,4,519,Recent marijuana use,475,414,0.871578947368421
+102 inputs,4,4,519,Ever had sexual intercourse,433,423,0.976905311778291
+102 inputs,4,4,519,Short sleep (≤5 hours),418,230,0.5502392344497608
+102 inputs,4,4,519,Unstable housing,376,69,0.18351063829787234
+102 inputs,4,4,519,Feels close to people at school,298,119,0.39932885906040266
+102 inputs,5,1,1097,School bullying,1084,383,0.3533210332103321
+102 inputs,5,1,1097,Electronic bullying,1087,285,0.2621895124195032
+102 inputs,5,1,1097,Persistent sadness,1091,880,0.8065994500458296
+102 inputs,5,1,1097,Ever used a vaping product,1080,133,0.12314814814814815
+102 inputs,5,1,1097,Recent alcohol use,1062,65,0.06120527306967985
+102 inputs,5,1,1097,Recent marijuana use,1082,15,0.013863216266173753
+102 inputs,5,1,1097,Ever had sexual intercourse,951,0,0.0
+102 inputs,5,1,1097,Short sleep (≤5 hours),935,311,0.332620320855615
+102 inputs,5,1,1097,Unstable housing,823,8,0.009720534629404616
+102 inputs,5,1,1097,Feels close to people at school,590,230,0.3898305084745763
+102 inputs,5,2,830,School bullying,814,332,0.40786240786240785
+102 inputs,5,2,830,Electronic bullying,822,319,0.3880778588807786
+102 inputs,5,2,830,Persistent sadness,822,713,0.8673965936739659
+102 inputs,5,2,830,Ever used a vaping product,815,450,0.5521472392638037
+102 inputs,5,2,830,Recent alcohol use,753,158,0.2098273572377158
+102 inputs,5,2,830,Recent marijuana use,797,154,0.1932245922208281
+102 inputs,5,2,830,Ever had sexual intercourse,688,688,1.0
+102 inputs,5,2,830,Short sleep (≤5 hours),700,250,0.35714285714285715
+102 inputs,5,2,830,Unstable housing,654,45,0.06880733944954129
+102 inputs,5,2,830,Feels close to people at school,493,191,0.38742393509127787
+102 inputs,5,3,682,School bullying,677,313,0.4623338257016248
+102 inputs,5,3,682,Electronic bullying,676,331,0.4896449704142012
+102 inputs,5,3,682,Persistent sadness,678,634,0.9351032448377581
+102 inputs,5,3,682,Ever used a vaping product,673,664,0.986627043090639
+102 inputs,5,3,682,Recent alcohol use,645,488,0.7565891472868217
+102 inputs,5,3,682,Recent marijuana use,654,511,0.7813455657492355
+102 inputs,5,3,682,Ever had sexual intercourse,624,624,1.0
+102 inputs,5,3,682,Short sleep (≤5 hours),562,267,0.4750889679715303
+102 inputs,5,3,682,Unstable housing,500,25,0.05
+102 inputs,5,3,682,Feels close to people at school,410,151,0.36829268292682926
+102 inputs,5,4,656,School bullying,652,261,0.4003067484662577
+102 inputs,5,4,656,Electronic bullying,650,222,0.3415384615384615
+102 inputs,5,4,656,Persistent sadness,655,607,0.9267175572519084
+102 inputs,5,4,656,Ever used a vaping product,649,552,0.8505392912172574
+102 inputs,5,4,656,Recent alcohol use,631,291,0.4611727416798732
+102 inputs,5,4,656,Recent marijuana use,632,300,0.47468354430379744
+102 inputs,5,4,656,Ever had sexual intercourse,583,0,0.0
+102 inputs,5,4,656,Short sleep (≤5 hours),555,237,0.42702702702702705
+102 inputs,5,4,656,Unstable housing,519,13,0.025048169556840076
+102 inputs,5,4,656,Feels close to people at school,410,162,0.3951219512195122
+102 inputs,5,5,132,School bullying,125,86,0.688
+102 inputs,5,5,132,Electronic bullying,125,79,0.632
+102 inputs,5,5,132,Persistent sadness,127,108,0.8503937007874016
+102 inputs,5,5,132,Ever used a vaping product,116,107,0.9224137931034483
+102 inputs,5,5,132,Recent alcohol use,105,102,0.9714285714285714
+102 inputs,5,5,132,Recent marijuana use,111,99,0.8918918918918919
+102 inputs,5,5,132,Ever had sexual intercourse,94,84,0.8936170212765957
+102 inputs,5,5,132,Short sleep (≤5 hours),101,57,0.5643564356435643
+102 inputs,5,5,132,Unstable housing,95,44,0.4631578947368421
+102 inputs,5,5,132,Feels close to people at school,68,32,0.47058823529411764
+94 without sexual follow-ups,1,1,3397,School bullying,3352,1375,0.4102028639618138
+94 without sexual follow-ups,1,1,3397,Electronic bullying,3360,1236,0.3678571428571429
+94 without sexual follow-ups,1,1,3397,Persistent sadness,3373,2942,0.8722205751556478
+94 without sexual follow-ups,1,1,3397,Ever used a vaping product,3333,1906,0.5718571857185718
+94 without sexual follow-ups,1,1,3397,Recent alcohol use,3196,1104,0.3454317897371715
+94 without sexual follow-ups,1,1,3397,Recent marijuana use,3276,1079,0.32936507936507936
+94 without sexual follow-ups,1,1,3397,Ever had sexual intercourse,2940,1396,0.4748299319727891
+94 without sexual follow-ups,1,1,3397,Short sleep (≤5 hours),2853,1122,0.3932702418506835
+94 without sexual follow-ups,1,1,3397,Unstable housing,2591,135,0.052103434967194134
+94 without sexual follow-ups,1,1,3397,Feels close to people at school,1971,766,0.38863521055301875
+94 without sexual follow-ups,2,1,2193,School bullying,2165,801,0.3699769053117783
+94 without sexual follow-ups,2,1,2193,Electronic bullying,2174,664,0.30542778288868444
+94 without sexual follow-ups,2,1,2193,Persistent sadness,2179,1848,0.8480954566314823
+94 without sexual follow-ups,2,1,2193,Ever used a vaping product,2164,779,0.3599815157116451
+94 without sexual follow-ups,2,1,2193,Recent alcohol use,2088,311,0.1489463601532567
+94 without sexual follow-ups,2,1,2193,Recent marijuana use,2150,248,0.11534883720930232
+94 without sexual follow-ups,2,1,2193,Ever had sexual intercourse,1880,578,0.3074468085106383
+94 without sexual follow-ups,2,1,2193,Short sleep (≤5 hours),1865,666,0.35710455764075066
+94 without sexual follow-ups,2,1,2193,Unstable housing,1697,54,0.03182086034177961
+94 without sexual follow-ups,2,1,2193,Feels close to people at school,1245,486,0.39036144578313253
+94 without sexual follow-ups,2,2,1204,School bullying,1187,574,0.4835720303285594
+94 without sexual follow-ups,2,2,1204,Electronic bullying,1186,572,0.4822934232715008
+94 without sexual follow-ups,2,2,1204,Persistent sadness,1194,1094,0.916247906197655
+94 without sexual follow-ups,2,2,1204,Ever used a vaping product,1169,1127,0.9640718562874252
+94 without sexual follow-ups,2,2,1204,Recent alcohol use,1108,793,0.7157039711191335
+94 without sexual follow-ups,2,2,1204,Recent marijuana use,1126,831,0.7380106571936057
+94 without sexual follow-ups,2,2,1204,Ever had sexual intercourse,1060,818,0.7716981132075472
+94 without sexual follow-ups,2,2,1204,Short sleep (≤5 hours),988,456,0.46153846153846156
+94 without sexual follow-ups,2,2,1204,Unstable housing,894,81,0.09060402684563758
+94 without sexual follow-ups,2,2,1204,Feels close to people at school,726,280,0.3856749311294766
+94 without sexual follow-ups,3,1,1693,School bullying,1669,617,0.36968244457759136
+94 without sexual follow-ups,3,1,1693,Electronic bullying,1677,498,0.29695885509839
+94 without sexual follow-ups,3,1,1693,Persistent sadness,1681,1378,0.8197501487209994
+94 without sexual follow-ups,3,1,1693,Ever used a vaping product,1666,360,0.21608643457382953
+94 without sexual follow-ups,3,1,1693,Recent alcohol use,1605,152,0.09470404984423676
+94 without sexual follow-ups,3,1,1693,Recent marijuana use,1663,52,0.03126879134095009
+94 without sexual follow-ups,3,1,1693,Ever had sexual intercourse,1429,361,0.25262421273617913
+94 without sexual follow-ups,3,1,1693,Short sleep (≤5 hours),1446,501,0.34647302904564314
+94 without sexual follow-ups,3,1,1693,Unstable housing,1300,42,0.03230769230769231
+94 without sexual follow-ups,3,1,1693,Feels close to people at school,929,370,0.3982777179763186
+94 without sexual follow-ups,3,2,1403,School bullying,1391,587,0.4219985621854781
+94 without sexual follow-ups,3,2,1403,Electronic bullying,1393,564,0.4048815506101938
+94 without sexual follow-ups,3,2,1403,Persistent sadness,1401,1303,0.9300499643112062
+94 without sexual follow-ups,3,2,1403,Ever used a vaping product,1387,1278,0.9214131218457101
+94 without sexual follow-ups,3,2,1403,Recent alcohol use,1336,707,0.5291916167664671
+94 without sexual follow-ups,3,2,1403,Recent marijuana use,1348,797,0.591246290801187
+94 without sexual follow-ups,3,2,1403,Ever had sexual intercourse,1279,829,0.6481626270523847
+94 without sexual follow-ups,3,2,1403,Short sleep (≤5 hours),1168,487,0.4169520547945205
+94 without sexual follow-ups,3,2,1403,Unstable housing,1076,29,0.02695167286245353
+94 without sexual follow-ups,3,2,1403,Feels close to people at school,873,320,0.3665521191294387
+94 without sexual follow-ups,3,3,301,School bullying,292,171,0.5856164383561644
+94 without sexual follow-ups,3,3,301,Electronic bullying,290,174,0.6
+94 without sexual follow-ups,3,3,301,Persistent sadness,291,261,0.8969072164948454
+94 without sexual follow-ups,3,3,301,Ever used a vaping product,280,268,0.9571428571428572
+94 without sexual follow-ups,3,3,301,Recent alcohol use,255,245,0.9607843137254902
+94 without sexual follow-ups,3,3,301,Recent marijuana use,265,230,0.8679245283018868
+94 without sexual follow-ups,3,3,301,Ever had sexual intercourse,232,206,0.8879310344827587
+94 without sexual follow-ups,3,3,301,Short sleep (≤5 hours),239,134,0.5606694560669456
+94 without sexual follow-ups,3,3,301,Unstable housing,215,64,0.29767441860465116
+94 without sexual follow-ups,3,3,301,Feels close to people at school,169,76,0.44970414201183434
+94 without sexual follow-ups,4,1,1413,School bullying,1390,534,0.3841726618705036
+94 without sexual follow-ups,4,1,1413,Electronic bullying,1399,429,0.30664760543245173
+94 without sexual follow-ups,4,1,1413,Persistent sadness,1400,1136,0.8114285714285714
+94 without sexual follow-ups,4,1,1413,Ever used a vaping product,1390,221,0.15899280575539568
+94 without sexual follow-ups,4,1,1413,Recent alcohol use,1328,90,0.0677710843373494
+94 without sexual follow-ups,4,1,1413,Recent marijuana use,1387,2,0.0014419610670511895
+94 without sexual follow-ups,4,1,1413,Ever had sexual intercourse,1172,252,0.2150170648464164
+94 without sexual follow-ups,4,1,1413,Short sleep (≤5 hours),1204,404,0.33554817275747506
+94 without sexual follow-ups,4,1,1413,Unstable housing,1078,45,0.041743970315398886
+94 without sexual follow-ups,4,1,1413,Feels close to people at school,752,297,0.3949468085106383
+94 without sexual follow-ups,4,2,1204,School bullying,1195,433,0.3623430962343096
+94 without sexual follow-ups,4,2,1204,Electronic bullying,1197,401,0.33500417710944025
+94 without sexual follow-ups,4,2,1204,Persistent sadness,1202,1089,0.9059900166389351
+94 without sexual follow-ups,4,2,1204,Ever used a vaping product,1189,947,0.7964676198486123
+94 without sexual follow-ups,4,2,1204,Recent alcohol use,1157,410,0.3543647363872083
+94 without sexual follow-ups,4,2,1204,Recent marijuana use,1167,486,0.41645244215938304
+94 without sexual follow-ups,4,2,1204,Ever had sexual intercourse,1093,588,0.5379688929551693
+94 without sexual follow-ups,4,2,1204,Short sleep (≤5 hours),998,386,0.3867735470941884
+94 without sexual follow-ups,4,2,1204,Unstable housing,911,14,0.015367727771679473
+94 without sexual follow-ups,4,2,1204,Feels close to people at school,738,289,0.3915989159891599
+94 without sexual follow-ups,4,3,703,School bullying,694,350,0.5043227665706052
+94 without sexual follow-ups,4,3,703,Electronic bullying,690,353,0.5115942028985507
+94 without sexual follow-ups,4,3,703,Persistent sadness,696,655,0.9410919540229885
+94 without sexual follow-ups,4,3,703,Ever used a vaping product,683,673,0.9853587115666179
+94 without sexual follow-ups,4,3,703,Recent alcohol use,645,538,0.834108527131783
+94 without sexual follow-ups,4,3,703,Recent marijuana use,656,529,0.8064024390243902
+94 without sexual follow-ups,4,3,703,Ever had sexual intercourse,619,508,0.8206785137318255
+94 without sexual follow-ups,4,3,703,Short sleep (≤5 hours),594,299,0.5033670033670034
+94 without sexual follow-ups,4,3,703,Unstable housing,551,44,0.07985480943738657
+94 without sexual follow-ups,4,3,703,Feels close to people at school,450,168,0.37333333333333335
+94 without sexual follow-ups,4,4,77,School bullying,73,58,0.7945205479452054
+94 without sexual follow-ups,4,4,77,Electronic bullying,74,53,0.7162162162162162
+94 without sexual follow-ups,4,4,77,Persistent sadness,75,62,0.8266666666666667
+94 without sexual follow-ups,4,4,77,Ever used a vaping product,71,65,0.9154929577464789
+94 without sexual follow-ups,4,4,77,Recent alcohol use,66,66,1.0
+94 without sexual follow-ups,4,4,77,Recent marijuana use,66,62,0.9393939393939394
+94 without sexual follow-ups,4,4,77,Ever had sexual intercourse,56,48,0.8571428571428571
+94 without sexual follow-ups,4,4,77,Short sleep (≤5 hours),57,33,0.5789473684210527
+94 without sexual follow-ups,4,4,77,Unstable housing,51,32,0.6274509803921569
+94 without sexual follow-ups,4,4,77,Feels close to people at school,31,12,0.3870967741935484
+94 without sexual follow-ups,5,1,1158,School bullying,1144,412,0.36013986013986016
+94 without sexual follow-ups,5,1,1158,Electronic bullying,1149,312,0.27154046997389036
+94 without sexual follow-ups,5,1,1158,Persistent sadness,1151,927,0.8053866203301477
+94 without sexual follow-ups,5,1,1158,Ever used a vaping product,1141,112,0.09815950920245399
+94 without sexual follow-ups,5,1,1158,Recent alcohol use,1120,1,0.0008928571428571428
+94 without sexual follow-ups,5,1,1158,Recent marijuana use,1143,0,0.0
+94 without sexual follow-ups,5,1,1158,Ever had sexual intercourse,1002,201,0.20059880239520958
+94 without sexual follow-ups,5,1,1158,Short sleep (≤5 hours),976,334,0.3422131147540984
+94 without sexual follow-ups,5,1,1158,Unstable housing,864,11,0.01273148148148148
+94 without sexual follow-ups,5,1,1158,Feels close to people at school,606,244,0.40264026402640263
+94 without sexual follow-ups,5,2,952,School bullying,937,392,0.4183564567769477
+94 without sexual follow-ups,5,2,952,Electronic bullying,942,362,0.3842887473460722
+94 without sexual follow-ups,5,2,952,Persistent sadness,945,854,0.9037037037037037
+94 without sexual follow-ups,5,2,952,Ever used a vaping product,934,754,0.8072805139186295
+94 without sexual follow-ups,5,2,952,Recent alcohol use,876,0,0.0
+94 without sexual follow-ups,5,2,952,Recent marijuana use,917,321,0.3500545256270447
+94 without sexual follow-ups,5,2,952,Ever had sexual intercourse,797,410,0.5144291091593476
+94 without sexual follow-ups,5,2,952,Short sleep (≤5 hours),781,298,0.38156209987195905
+94 without sexual follow-ups,5,2,952,Unstable housing,723,46,0.0636237897648686
+94 without sexual follow-ups,5,2,952,Feels close to people at school,577,214,0.3708838821490468
+94 without sexual follow-ups,5,3,619,School bullying,614,304,0.495114006514658
+94 without sexual follow-ups,5,3,619,Electronic bullying,612,308,0.5032679738562091
+94 without sexual follow-ups,5,3,619,Persistent sadness,616,589,0.9561688311688312
+94 without sexual follow-ups,5,3,619,Ever used a vaping product,611,610,0.9983633387888707
+94 without sexual follow-ups,5,3,619,Recent alcohol use,583,491,0.8421955403087479
+94 without sexual follow-ups,5,3,619,Recent marijuana use,590,489,0.8288135593220339
+94 without sexual follow-ups,5,3,619,Ever had sexual intercourse,566,464,0.8197879858657244
+94 without sexual follow-ups,5,3,619,Short sleep (≤5 hours),520,257,0.49423076923076925
+94 without sexual follow-ups,5,3,619,Unstable housing,476,27,0.05672268907563025
+94 without sexual follow-ups,5,3,619,Feels close to people at school,386,142,0.36787564766839376
+94 without sexual follow-ups,5,4,535,School bullying,531,181,0.3408662900188324
+94 without sexual follow-ups,5,4,535,Electronic bullying,531,173,0.3258003766478343
+94 without sexual follow-ups,5,4,535,Persistent sadness,533,465,0.8724202626641651
+94 without sexual follow-ups,5,4,535,Ever used a vaping product,529,324,0.6124763705103969
+94 without sexual follow-ups,5,4,535,Recent alcohol use,511,511,1.0
+94 without sexual follow-ups,5,4,535,Recent marijuana use,513,171,0.3333333333333333
+94 without sexual follow-ups,5,4,535,Ever had sexual intercourse,480,236,0.49166666666666664
+94 without sexual follow-ups,5,4,535,Short sleep (≤5 hours),472,176,0.3728813559322034
+94 without sexual follow-ups,5,4,535,Unstable housing,428,5,0.011682242990654205
+94 without sexual follow-ups,5,4,535,Feels close to people at school,332,133,0.4006024096385542
+94 without sexual follow-ups,5,5,133,School bullying,126,86,0.6825396825396826
+94 without sexual follow-ups,5,5,133,Electronic bullying,126,81,0.6428571428571429
+94 without sexual follow-ups,5,5,133,Persistent sadness,128,107,0.8359375
+94 without sexual follow-ups,5,5,133,Ever used a vaping product,118,106,0.8983050847457628
+94 without sexual follow-ups,5,5,133,Recent alcohol use,106,101,0.9528301886792453
+94 without sexual follow-ups,5,5,133,Recent marijuana use,113,98,0.8672566371681416
+94 without sexual follow-ups,5,5,133,Ever had sexual intercourse,95,85,0.8947368421052632
+94 without sexual follow-ups,5,5,133,Short sleep (≤5 hours),104,57,0.5480769230769231
+94 without sexual follow-ups,5,5,133,Unstable housing,100,46,0.46
+94 without sexual follow-ups,5,5,133,Feels close to people at school,70,33,0.4714285714285714

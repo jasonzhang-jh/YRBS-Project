@@ -1,0 +1,197 @@
+panel,field,label,missing
+102 inputs,Q1,How old are you,0.003532528701795702
+102 inputs,Q2,What is your sex,0.012363850456284957
+102 inputs,Q3,In what grade are you,0.012952605239917574
+102 inputs,Q6,How tall are you,0.11156903149838092
+102 inputs,Q7,How much do you weigh,0.11156903149838092
+102 inputs,Q8,Seat belt use,0.29526052399175745
+102 inputs,Q9,Riding with a drinking driver,0.020017662643508977
+102 inputs,Q10,Drinking and driving,0.05004415660877245
+102 inputs,Q11,Texting and driving,0.1174565793347071
+102 inputs,Q12,Weapon carrying at school,0.022372681778039447
+102 inputs,Q13,Gun carrying,0.4118339711510156
+102 inputs,Q14,Safety concerns at school,0.08065940535766854
+102 inputs,Q15,Threatened at school,0.12599352369738004
+102 inputs,Q16,Times in fight past 12 months,0.39947012069473065
+102 inputs,Q17,Physical fighting at school,0.16279069767441862
+102 inputs,Q18,Saw physical violence in neighborhood,0.3229319988224904
+102 inputs,Q19,Ever been physically forced sexual intercourse,0.15749190462172505
+102 inputs,Q20,Sexual violence,0.2664115395937592
+102 inputs,Q21,Sexual dating violence,0.2637621430674124
+102 inputs,Q22,Physical dating violence,0.04209596702973212
+102 inputs,Q23,treated unfairly in school b/c race/ethnicity,0.12216661760376803
+102 inputs,Q24,Bullied at school,0.013246982631733883
+102 inputs,Q25,Electronic bullying,0.010891963497203415
+102 inputs,Q26,Sad or hopeless,0.007065057403591404
+102 inputs,Q31,Ever cigarette use,0.16131881071533707
+102 inputs,Q32,Initiation of cigarette smoking,0.1969384751251104
+102 inputs,Q33,Current cigarette use,0.034442154842508094
+102 inputs,Q34,Smoked >10 cigarettes,0.37179864586399763
+102 inputs,Q35,Electronic vapor product use,0.018840153076243746
+102 inputs,Q36,Current electronic vapor product use,0.06800117750956726
+102 inputs,Q37,EVP from store,0.2634677656755961
+102 inputs,Q38,Current smokeless tobacco use,0.07300559317044451
+102 inputs,Q39,Current cigar use,0.06623491315866942
+102 inputs,Q40,All tobacco product cessation,0.2846629378863703
+102 inputs,Q41,Initiation of alcohol use,0.04739476008242567
+102 inputs,Q42,Current alcohol use,0.05916985575507801
+102 inputs,Q43,Current binge drinking,0.1872240211951722
+102 inputs,Q44,Drinks in a row past 30 days,0.3344127171033265
+102 inputs,Q45,Source of alcohol,0.2396231969384751
+102 inputs,Q46,Ever marijuana use,0.20253164556962025
+102 inputs,Q47,Initiation of marijuana use,0.047983514866058286
+102 inputs,Q48,Current marijuana use,0.03561966440977333
+102 inputs,Q49,Ever prescription pain medicine use,0.031204003532528703
+102 inputs,Q50,Ever cocaine use,0.09743891669119811
+102 inputs,Q51,Ever inhalant use,0.2355019134530468
+102 inputs,Q52,Ever heroin use ,0.048572269649690906
+102 inputs,Q53,Ever methamphetamine use,0.052693553135119225
+102 inputs,Q54,Ever ecstasy use,0.10126582278481013
+102 inputs,Q55,Illegal injected drug use,0.2034147777450692
+102 inputs,Q56,Ever sexual intercourse,0.13453046806005298
+102 inputs,Q57,Sex before 13 years,0.079187518398587
+102 inputs,Q58,Number of sex partners,0.14689431851633794
+102 inputs,Q59,Current sexual activity,0.10656461583750368
+102 inputs,Q60,Alcohol/drugs and sex,0.11922284368560494
+102 inputs,Q61,Condom use,0.10656461583750368
+102 inputs,Q62,Birth control pill use,0.14659994112452163
+102 inputs,Q63,Sex of sexual contacts,0.2834854283191051
+102 inputs,Q64,Sexual identity,0.13453046806005298
+102 inputs,Q65,Transgender,0.1312923167500736
+102 inputs,Q66,Perception of weight,0.3921106858993229
+102 inputs,Q67,Weight loss,0.2699440682955549
+102 inputs,Q68,Fruit juice drinking,0.10980276714748308
+102 inputs,Q69,Fruit eating,0.06535178098322049
+102 inputs,Q70,Green salad eating,0.18369149249337652
+102 inputs,Q71,Potato eating,0.18781277597880483
+102 inputs,Q72,Carrot eating,0.1866352664115396
+102 inputs,Q73,Other vegetable eating,0.18957904032970269
+102 inputs,Q74,No soda drinking,0.18928466293788637
+102 inputs,Q75,Breakfast eating,0.3588460406240801
+102 inputs,Q76,Physical activity >= 5 days,0.07065057403591404
+102 inputs,Q77,PE attendance,0.2637621430674124
+102 inputs,Q78,Sports team participation,0.31586694141889904
+102 inputs,Q79,Concussion,0.16808949072711216
+102 inputs,Q80,Social media,0.26788342655284075
+102 inputs,Q81,HIV testing,0.16014130114807182
+102 inputs,Q82,STD testing,0.3152781866352664
+102 inputs,Q83,Oral health care,0.11922284368560494
+102 inputs,Q84,Current mental health,0.16985575507801
+102 inputs,Q85,Hours of sleep on school night,0.16014130114807182
+102 inputs,Q86,Unstable Housing,0.23726817780394466
+102 inputs,Q87,Grades in school,0.19929349425964085
+102 inputs,Q88,Ever sexual abuse by adult or older person ACEs,0.27553723874006475
+102 inputs,Q89,Ever parental emotional abuse ACEs,0.260523991757433
+102 inputs,Q90,Ever parental physical abuse ACEs,0.2590521047983515
+102 inputs,Q91,Adults in home intimate partner violence ACEs,0.2684721813364734
+102 inputs,Q92,Current Rx Pain med w/out Rx,0.3423609066823668
+102 inputs,Q93,Ever used hallucinogenic drugs,0.42331468943185163
+102 inputs,Q94,If verbally asked for consent last sexual contact,0.40712393288195464
+102 inputs,Q95,Sports drinks,0.363556078893141
+102 inputs,Q96,Plain water,0.39299381807477185
+102 inputs,Q97,Muscle strengthening,0.422725934648219
+102 inputs,Q98,Sunburn,0.4421548425080954
+102 inputs,Q99,How often household adult met basic needs ACEs,0.24345010303208714
+102 inputs,Q100,Ever lived w/parent/guardian w/substance abuse ACE,0.29673241095083897
+102 inputs,Q101,Ever lived with parent/guardian w mental illness A,0.2946717692081248
+102 inputs,Q102,Ever incarcerated parent/guardian ACEs,0.28996173093906386
+102 inputs,Q103,Feel close to people at their school,0.4197821607300559
+102 inputs,Q104,Parental monitoring,0.43773918163085074
+102 inputs,Q105,Unfairly disciplined at school,0.4533411833971151
+102 inputs,Q106,Difficulty concentrating,0.4424492198999117
+102 inputs,Q107,How well speak English,0.4436267294671769
+102 inputs,RACEETH,Race/Ethnicity,0.012952605239917574
+94 without sexual follow-ups,Q1,How old are you,0.003532528701795702
+94 without sexual follow-ups,Q2,What is your sex,0.012363850456284957
+94 without sexual follow-ups,Q3,In what grade are you,0.012952605239917574
+94 without sexual follow-ups,Q6,How tall are you,0.11156903149838092
+94 without sexual follow-ups,Q7,How much do you weigh,0.11156903149838092
+94 without sexual follow-ups,Q8,Seat belt use,0.29526052399175745
+94 without sexual follow-ups,Q9,Riding with a drinking driver,0.020017662643508977
+94 without sexual follow-ups,Q10,Drinking and driving,0.05004415660877245
+94 without sexual follow-ups,Q11,Texting and driving,0.1174565793347071
+94 without sexual follow-ups,Q12,Weapon carrying at school,0.022372681778039447
+94 without sexual follow-ups,Q13,Gun carrying,0.4118339711510156
+94 without sexual follow-ups,Q14,Safety concerns at school,0.08065940535766854
+94 without sexual follow-ups,Q15,Threatened at school,0.12599352369738004
+94 without sexual follow-ups,Q16,Times in fight past 12 months,0.39947012069473065
+94 without sexual follow-ups,Q17,Physical fighting at school,0.16279069767441862
+94 without sexual follow-ups,Q18,Saw physical violence in neighborhood,0.3229319988224904
+94 without sexual follow-ups,Q19,Ever been physically forced sexual intercourse,0.15749190462172505
+94 without sexual follow-ups,Q20,Sexual violence,0.2664115395937592
+94 without sexual follow-ups,Q21,Sexual dating violence,0.2637621430674124
+94 without sexual follow-ups,Q22,Physical dating violence,0.04209596702973212
+94 without sexual follow-ups,Q23,treated unfairly in school b/c race/ethnicity,0.12216661760376803
+94 without sexual follow-ups,Q24,Bullied at school,0.013246982631733883
+94 without sexual follow-ups,Q25,Electronic bullying,0.010891963497203415
+94 without sexual follow-ups,Q26,Sad or hopeless,0.007065057403591404
+94 without sexual follow-ups,Q31,Ever cigarette use,0.16131881071533707
+94 without sexual follow-ups,Q32,Initiation of cigarette smoking,0.1969384751251104
+94 without sexual follow-ups,Q33,Current cigarette use,0.034442154842508094
+94 without sexual follow-ups,Q34,Smoked >10 cigarettes,0.37179864586399763
+94 without sexual follow-ups,Q35,Electronic vapor product use,0.018840153076243746
+94 without sexual follow-ups,Q36,Current electronic vapor product use,0.06800117750956726
+94 without sexual follow-ups,Q37,EVP from store,0.2634677656755961
+94 without sexual follow-ups,Q38,Current smokeless tobacco use,0.07300559317044451
+94 without sexual follow-ups,Q39,Current cigar use,0.06623491315866942
+94 without sexual follow-ups,Q40,All tobacco product cessation,0.2846629378863703
+94 without sexual follow-ups,Q41,Initiation of alcohol use,0.04739476008242567
+94 without sexual follow-ups,Q42,Current alcohol use,0.05916985575507801
+94 without sexual follow-ups,Q43,Current binge drinking,0.1872240211951722
+94 without sexual follow-ups,Q44,Drinks in a row past 30 days,0.3344127171033265
+94 without sexual follow-ups,Q45,Source of alcohol,0.2396231969384751
+94 without sexual follow-ups,Q46,Ever marijuana use,0.20253164556962025
+94 without sexual follow-ups,Q47,Initiation of marijuana use,0.047983514866058286
+94 without sexual follow-ups,Q48,Current marijuana use,0.03561966440977333
+94 without sexual follow-ups,Q49,Ever prescription pain medicine use,0.031204003532528703
+94 without sexual follow-ups,Q50,Ever cocaine use,0.09743891669119811
+94 without sexual follow-ups,Q51,Ever inhalant use,0.2355019134530468
+94 without sexual follow-ups,Q52,Ever heroin use ,0.048572269649690906
+94 without sexual follow-ups,Q53,Ever methamphetamine use,0.052693553135119225
+94 without sexual follow-ups,Q54,Ever ecstasy use,0.10126582278481013
+94 without sexual follow-ups,Q55,Illegal injected drug use,0.2034147777450692
+94 without sexual follow-ups,Q56,Ever sexual intercourse,0.13453046806005298
+94 without sexual follow-ups,Q64,Sexual identity,0.13453046806005298
+94 without sexual follow-ups,Q65,Transgender,0.1312923167500736
+94 without sexual follow-ups,Q66,Perception of weight,0.3921106858993229
+94 without sexual follow-ups,Q67,Weight loss,0.2699440682955549
+94 without sexual follow-ups,Q68,Fruit juice drinking,0.10980276714748308
+94 without sexual follow-ups,Q69,Fruit eating,0.06535178098322049
+94 without sexual follow-ups,Q70,Green salad eating,0.18369149249337652
+94 without sexual follow-ups,Q71,Potato eating,0.18781277597880483
+94 without sexual follow-ups,Q72,Carrot eating,0.1866352664115396
+94 without sexual follow-ups,Q73,Other vegetable eating,0.18957904032970269
+94 without sexual follow-ups,Q74,No soda drinking,0.18928466293788637
+94 without sexual follow-ups,Q75,Breakfast eating,0.3588460406240801
+94 without sexual follow-ups,Q76,Physical activity >= 5 days,0.07065057403591404
+94 without sexual follow-ups,Q77,PE attendance,0.2637621430674124
+94 without sexual follow-ups,Q78,Sports team participation,0.31586694141889904
+94 without sexual follow-ups,Q79,Concussion,0.16808949072711216
+94 without sexual follow-ups,Q80,Social media,0.26788342655284075
+94 without sexual follow-ups,Q81,HIV testing,0.16014130114807182
+94 without sexual follow-ups,Q82,STD testing,0.3152781866352664
+94 without sexual follow-ups,Q83,Oral health care,0.11922284368560494
+94 without sexual follow-ups,Q84,Current mental health,0.16985575507801
+94 without sexual follow-ups,Q85,Hours of sleep on school night,0.16014130114807182
+94 without sexual follow-ups,Q86,Unstable Housing,0.23726817780394466
+94 without sexual follow-ups,Q87,Grades in school,0.19929349425964085
+94 without sexual follow-ups,Q88,Ever sexual abuse by adult or older person ACEs,0.27553723874006475
+94 without sexual follow-ups,Q89,Ever parental emotional abuse ACEs,0.260523991757433
+94 without sexual follow-ups,Q90,Ever parental physical abuse ACEs,0.2590521047983515
+94 without sexual follow-ups,Q91,Adults in home intimate partner violence ACEs,0.2684721813364734
+94 without sexual follow-ups,Q92,Current Rx Pain med w/out Rx,0.3423609066823668
+94 without sexual follow-ups,Q93,Ever used hallucinogenic drugs,0.42331468943185163
+94 without sexual follow-ups,Q95,Sports drinks,0.363556078893141
+94 without sexual follow-ups,Q96,Plain water,0.39299381807477185
+94 without sexual follow-ups,Q97,Muscle strengthening,0.422725934648219
+94 without sexual follow-ups,Q98,Sunburn,0.4421548425080954
+94 without sexual follow-ups,Q99,How often household adult met basic needs ACEs,0.24345010303208714
+94 without sexual follow-ups,Q100,Ever lived w/parent/guardian w/substance abuse ACE,0.29673241095083897
+94 without sexual follow-ups,Q101,Ever lived with parent/guardian w mental illness A,0.2946717692081248
+94 without sexual follow-ups,Q102,Ever incarcerated parent/guardian ACEs,0.28996173093906386
+94 without sexual follow-ups,Q103,Feel close to people at their school,0.4197821607300559
+94 without sexual follow-ups,Q104,Parental monitoring,0.43773918163085074
+94 without sexual follow-ups,Q105,Unfairly disciplined at school,0.4533411833971151
+94 without sexual follow-ups,Q106,Difficulty concentrating,0.4424492198999117
+94 without sexual follow-ups,Q107,How well speak English,0.4436267294671769
+94 without sexual follow-ups,RACEETH,Race/Ethnicity,0.012952605239917574
