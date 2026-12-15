@@ -1,0 +1,24 @@
+{
+  "dimensions": 4,
+  "k": 2,
+  "silhouette": 0.30021791664603265,
+  "smallest_fraction": 0.3755306831339251,
+  "mean_resample_ARI": 0.9285336631670619,
+  "min_resample_ARI": 0.89027521752731,
+  "selection": "Highest mean stability among groups with >=5% development membership; no plan/attempt values accessed",
+  "panel": [
+    "Q26",
+    "Q24",
+    "Q25",
+    "Q14",
+    "Q85",
+    "Q76",
+    "Q42",
+    "Q48"
+  ],
+  "development_N": 2591,
+  "resamples": 20,
+  "resampling": "80% of released design groups without replacement",
+  "reproducibility_flag": true,
+  "flag_rule": "Pragmatic exploratory mean ARI >=0.6; not a validated subtype criterion"
+}

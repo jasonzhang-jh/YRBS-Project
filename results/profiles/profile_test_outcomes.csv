@@ -1,0 +1,5 @@
+profile,outcome,profile_N,observed_denominator,yes_n,unweighted_proportion,weighted_proportion,exploratory_only,stability_flag_passed
+1,Q28,471,469,267,0.5692963752665245,0.5055732091145431,True,True
+1,Q29,471,456,143,0.31359649122807015,0.2758922627435492,True,True
+2,Q28,264,264,187,0.7083333333333334,0.6213243052637085,True,True
+2,Q29,264,256,143,0.55859375,0.4500524544221116,True,True
