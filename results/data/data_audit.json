@@ -1,0 +1,33 @@
+{
+  "N": 20103,
+  "observed_ideation": 19667,
+  "ideation_yes": 4214,
+  "raw_prevalence": 0.214267554787207,
+  "weighted_prevalence": 0.20428621513185716,
+  "missing_ideation": 436,
+  "development_N": 15544,
+  "test_N": 4123,
+  "development_ideation_N": 3397,
+  "development_groups": 74,
+  "test_groups": 14,
+  "candidate_questions": 100,
+  "full_development_eligible_questions": 57,
+  "profile_panel": [
+    "Q26",
+    "Q24",
+    "Q25",
+    "Q14",
+    "Q85",
+    "Q76",
+    "Q42",
+    "Q48"
+  ],
+  "profile_development_complete_N": 2591,
+  "split_seed": 347,
+  "grouping": "STRATUM + PSU; not verified school IDs",
+  "sha256": {
+    "input.sas": "89a7d57d9658bb8233d892544b436b8931c2b1d18dce7d8af52080465114771f",
+    "guide.pdf": "54b081c797873c1a16d7b6d4be728591667fb7781e799ee2bec9fa6ae3f90a61",
+    "XXH2023_YRBS_Data.dat": "0a83cba11dc8a0cdf0043aacf0b80478f86cf93a91a8ecb81a276518e486241a"
+  }
+}

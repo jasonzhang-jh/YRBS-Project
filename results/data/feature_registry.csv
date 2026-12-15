@@ -1,0 +1,109 @@
+variable,label,development_missing_fraction,candidate,eligible_on_full_development,role
+Q1,How old are you,0.005339680905815749,True,True,candidate; fold-specific coverage filter
+Q2,What is your sex,0.006497683993823984,True,True,candidate; fold-specific coverage filter
+Q3,In what grade are you,0.009135357694287185,True,True,candidate; fold-specific coverage filter
+Q4,Are you Hispanic/Latino,0.00868502316006176,False,False,excluded: replaced with derived RACEETH
+Q5,What is your race,0.05474781266083376,False,False,excluded: replaced with derived RACEETH
+Q6,How tall are you,0.10093926917138446,False,False,excluded: continuous anthropometrics outside first categorical pipeline
+Q7,How much do you weigh,0.10093926917138446,False,False,excluded: continuous anthropometrics outside first categorical pipeline
+Q8,Seat belt use,0.31156716417910446,True,False,candidate; fold-specific coverage filter
+Q9,Riding with a drinking driver,0.03030108080288214,True,True,candidate; fold-specific coverage filter
+Q10,Drinking and driving,0.054104477611940295,True,True,candidate; fold-specific coverage filter
+Q11,Texting and driving,0.12712300566134843,True,True,candidate; fold-specific coverage filter
+Q12,Weapon carrying at school,0.030558414822439525,True,True,candidate; fold-specific coverage filter
+Q13,Gun carrying,0.41932578486875965,True,False,candidate; fold-specific coverage filter
+Q14,Safety concerns at school,0.06954451878538342,True,True,candidate; fold-specific coverage filter
+Q15,Threatened at school,0.11985331960885229,True,True,candidate; fold-specific coverage filter
+Q16,Times in fight past 12 months,0.4099330931549151,True,False,candidate; fold-specific coverage filter
+Q17,Physical fighting at school,0.14294904786412763,True,True,candidate; fold-specific coverage filter
+Q18,Saw physical violence in neighborhood,0.3256562017498713,True,False,candidate; fold-specific coverage filter
+Q19,Ever been physically forced sexual intercourse,0.15395007720020587,True,True,candidate; fold-specific coverage filter
+Q20,Sexual violence,0.25328100874935666,True,False,candidate; fold-specific coverage filter
+Q21,Sexual dating violence,0.24852032938754504,True,False,candidate; fold-specific coverage filter
+Q22,Physical dating violence,0.02341739577972208,True,True,candidate; fold-specific coverage filter
+Q23,treated unfairly in school b/c race/ethnicity,0.10518528049408132,True,True,candidate; fold-specific coverage filter
+Q24,Bullied at school,0.006948018528049408,True,True,candidate; fold-specific coverage filter
+Q25,Electronic bullying,0.008363355635615029,True,True,candidate; fold-specific coverage filter
+Q26,Sad or hopeless,0.008878023674729799,True,True,candidate; fold-specific coverage filter
+Q27,Considered suicide,0.0,False,False,excluded: target or reserved suicide outcomes
+Q28,Made a suicide plan past 12 months,0.0974009264024704,False,False,excluded: target or reserved suicide outcomes
+Q29,Actually attempted suicide,0.02586206896551724,False,False,excluded: target or reserved suicide outcomes
+Q30,Injurious suicide attempt,0.3122748327328873,False,False,excluded: target or reserved suicide outcomes
+Q31,Ever cigarette use,0.16160576428203807,True,True,candidate; fold-specific coverage filter
+Q32,Initiation of cigarette smoking,0.18823983530622748,True,True,candidate; fold-specific coverage filter
+Q33,Current cigarette use,0.016212043232115284,True,True,candidate; fold-specific coverage filter
+Q34,Smoked >10 cigarettes,0.38548636129696345,True,False,candidate; fold-specific coverage filter
+Q35,Electronic vapor product use,0.012673700463201236,True,True,candidate; fold-specific coverage filter
+Q36,Current electronic vapor product use,0.04805712815234174,True,True,candidate; fold-specific coverage filter
+Q37,EVP from store,0.25759135357694285,True,False,candidate; fold-specific coverage filter
+Q38,Current smokeless tobacco use,0.0682578486875965,True,True,candidate; fold-specific coverage filter
+Q39,Current cigar use,0.06697117858980957,True,True,candidate; fold-specific coverage filter
+Q40,All tobacco product cessation,0.27431806484817295,True,False,candidate; fold-specific coverage filter
+Q41,Initiation of alcohol use,0.03988677303139475,True,True,candidate; fold-specific coverage filter
+Q42,Current alcohol use,0.042331446217189914,True,True,candidate; fold-specific coverage filter
+Q43,Current binge drinking,0.18045548121461658,True,True,candidate; fold-specific coverage filter
+Q44,Drinks in a row past 30 days,0.3193515182707154,True,False,candidate; fold-specific coverage filter
+Q45,Source of alcohol,0.24787699433865157,True,False,candidate; fold-specific coverage filter
+Q46,Ever marijuana use,0.21384457025218734,True,False,candidate; fold-specific coverage filter
+Q47,Initiation of marijuana use,0.04644879053010808,True,True,candidate; fold-specific coverage filter
+Q48,Current marijuana use,0.024382398353062273,True,True,candidate; fold-specific coverage filter
+Q49,Ever prescription pain medicine use,0.022388059701492536,True,True,candidate; fold-specific coverage filter
+Q50,Ever cocaine use,0.09000257334019557,True,True,candidate; fold-specific coverage filter
+Q51,Ever inhalant use,0.25669068450849203,True,False,candidate; fold-specific coverage filter
+Q52,Ever heroin use ,0.034096757591353576,True,True,candidate; fold-specific coverage filter
+Q53,Ever methamphetamine use,0.042074112197632525,True,True,candidate; fold-specific coverage filter
+Q54,Ever ecstasy use,0.09971693257848688,True,True,candidate; fold-specific coverage filter
+Q55,Illegal injected drug use,0.18901183736489963,True,True,candidate; fold-specific coverage filter
+Q56,Ever sexual intercourse,0.1372233659289758,True,True,candidate; fold-specific coverage filter
+Q57,Sex before 13 years,0.06516984045290787,True,True,candidate; fold-specific coverage filter
+Q58,Number of sex partners,0.12306999485331961,True,True,candidate; fold-specific coverage filter
+Q59,Current sexual activity,0.0894879053010808,True,True,candidate; fold-specific coverage filter
+Q60,Alcohol/drugs and sex,0.11573597529593413,True,True,candidate; fold-specific coverage filter
+Q61,Condom use,0.0903242408646423,True,True,candidate; fold-specific coverage filter
+Q62,Birth control pill use,0.1172156459083891,True,True,candidate; fold-specific coverage filter
+Q63,Sex of sexual contacts,0.2703937210499228,True,False,candidate; fold-specific coverage filter
+Q64,Sexual identity,0.10582861554297478,True,True,candidate; fold-specific coverage filter
+Q65,Transgender,0.10222593926917138,True,True,candidate; fold-specific coverage filter
+Q66,Perception of weight,0.41906845084920225,True,False,candidate; fold-specific coverage filter
+Q67,Weight loss,0.28242408646423056,True,False,candidate; fold-specific coverage filter
+Q68,Fruit juice drinking,0.1136129696345857,True,True,candidate; fold-specific coverage filter
+Q69,Fruit eating,0.05764282038085435,True,True,candidate; fold-specific coverage filter
+Q70,Green salad eating,0.19357951621204322,True,True,candidate; fold-specific coverage filter
+Q71,Potato eating,0.1949305198147195,True,True,candidate; fold-specific coverage filter
+Q72,Carrot eating,0.1948018528049408,True,True,candidate; fold-specific coverage filter
+Q73,Other vegetable eating,0.19801852804940814,True,True,candidate; fold-specific coverage filter
+Q74,No soda drinking,0.20245753988677304,True,False,candidate; fold-specific coverage filter
+Q75,Breakfast eating,0.34926659804426147,True,False,candidate; fold-specific coverage filter
+Q76,Physical activity >= 5 days,0.06510550694801853,True,True,candidate; fold-specific coverage filter
+Q77,PE attendance,0.27052238805970147,True,False,candidate; fold-specific coverage filter
+Q78,Sports team participation,0.32649253731343286,True,False,candidate; fold-specific coverage filter
+Q79,Concussion,0.17756047349459597,True,True,candidate; fold-specific coverage filter
+Q80,Social media,0.2801080802882141,True,False,candidate; fold-specific coverage filter
+Q81,HIV testing,0.15806742151312403,True,True,candidate; fold-specific coverage filter
+Q82,STD testing,0.3394879053010808,True,False,candidate; fold-specific coverage filter
+Q83,Oral health care,0.12493566649511065,True,True,candidate; fold-specific coverage filter
+Q84,Current mental health,0.162892434379825,True,True,candidate; fold-specific coverage filter
+Q85,Hours of sleep on school night,0.15304940813175502,True,True,candidate; fold-specific coverage filter
+Q86,Unstable Housing,0.24150797735460627,True,False,candidate; fold-specific coverage filter
+Q87,Grades in school,0.19763252702007206,True,True,candidate; fold-specific coverage filter
+Q88,Ever sexual abuse by adult or older person ACEs,0.2736103962943901,True,False,candidate; fold-specific coverage filter
+Q89,Ever parental emotional abuse ACEs,0.2719377251672671,True,False,candidate; fold-specific coverage filter
+Q90,Ever parental physical abuse ACEs,0.27348172928461145,True,False,candidate; fold-specific coverage filter
+Q91,Adults in home intimate partner violence ACEs,0.27560473494595983,True,False,candidate; fold-specific coverage filter
+Q92,Current Rx Pain med w/out Rx,0.35119660319094187,True,False,candidate; fold-specific coverage filter
+Q93,Ever used hallucinogenic drugs,0.4372748327328873,True,False,candidate; fold-specific coverage filter
+Q94,If verbally asked for consent last sexual contact,0.42016212043232115,True,False,candidate; fold-specific coverage filter
+Q95,Sports drinks,0.3869016984045291,True,False,candidate; fold-specific coverage filter
+Q96,Plain water,0.3917910447761194,True,False,candidate; fold-specific coverage filter
+Q97,Muscle strengthening,0.42929747812660835,True,False,candidate; fold-specific coverage filter
+Q98,Sunburn,0.45413021101389606,True,False,candidate; fold-specific coverage filter
+Q99,How often household adult met basic needs ACEs,0.24684765826042201,True,False,candidate; fold-specific coverage filter
+Q100,Ever lived w/parent/guardian w/substance abuse ACE,0.30153113741636645,True,False,candidate; fold-specific coverage filter
+Q101,Ever lived with parent/guardian w mental illness A,0.3036541430777149,True,False,candidate; fold-specific coverage filter
+Q102,Ever incarcerated parent/guardian ACEs,0.30262480699948535,True,False,candidate; fold-specific coverage filter
+Q103,Feel close to people at their school,0.43399382398353065,True,False,candidate; fold-specific coverage filter
+Q104,Parental monitoring,0.4516855378281009,True,False,candidate; fold-specific coverage filter
+Q105,Unfairly disciplined at school,0.46107822954194544,True,False,candidate; fold-specific coverage filter
+Q106,Difficulty concentrating,0.45747555326814204,True,False,candidate; fold-specific coverage filter
+Q107,How well speak English,0.4561245496654658,True,False,candidate; fold-specific coverage filter
+RACEETH,Race/Ethnicity,0.013059701492537313,True,True,candidate; fold-specific coverage filter
